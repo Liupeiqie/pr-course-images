@@ -1,0 +1,6 @@
+interface:
+  display_name: "课程 AI 配图与 PR 铺图"
+  short_description: "按实际课程字幕生成配图，在 PR 原序列 V3 铺图与缓推，支持改稿替换和断点续跑"
+  default_prompt: "用 $pr-course-images 给当前 PR 序列按实际字幕生成配图并铺到 V3，先展示一张样图及对应语义和时间。"
+policy:
+  allow_implicit_invocation: true
